@@ -1,0 +1,1 @@
+(()=>{const signature=()=>{const e=document.querySelector("#reader .r-home");if(e)e.innerHTML="Guiseppe <strong>Garza</strong>"};signature();addEventListener("routechange",signature);startSequence(window.homePlates)})();
