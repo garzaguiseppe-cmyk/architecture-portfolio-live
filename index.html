@@ -1,3 +1,72 @@
 <!doctype html>
-<html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guiseppe Garza</title></head>
-<body><a href="site/index.html">Open Guiseppe Garza’s portfolio</a><script>location.replace('site/index.html'+location.search+location.hash)</script></body></html>
+<html lang="en-NZ"><head>
+<meta charset="utf-8">
+<base href="site/index.html">
+<script>
+if (location.protocol === 'https:' || location.protocol === 'http:') {
+  history.replaceState(history.state, '', document.baseURI + location.search + location.hash)
+  document.querySelector('base').remove()
+}
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guiseppe Garza, Selected work</title>
+<meta name="robots" content="noindex,nofollow">
+<script>
+if(location.protocol==='http:'||location.protocol==='https:'){
+ for(const name of ['Light','Black','Regular','Bold']){
+  const preload=document.createElement('link')
+  preload.rel='preload';preload.as='font';preload.href='fonts/GTZirkon-'+name+'.woff2'
+  preload.type='font/woff2';preload.crossOrigin='anonymous'
+  document.head.append(preload)
+ }
+}
+</script>
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="frame.css">
+<link rel="stylesheet" href="home09.css">
+<link rel="stylesheet" href="../studies/section.css">
+<link rel="stylesheet" href="../studies/pages.css">
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="seq.css">
+<link rel="stylesheet" href="threshold.css">
+<link rel="stylesheet" href="nav.css">
+</head>
+<body>
+<noscript><a href="docs/Guiseppe-Garza-Portfolio.pdf">View the printed portfolio (PDF)</a></noscript>
+<main id="home" hidden>
+
+    <div class="signature">
+      <h1>Guiseppe <strong>Garza</strong></h1>
+      <p>Architectural designer &amp; urban planner</p>
+    </div>
+    <button id="mobile-menu" aria-controls="home-directory" aria-expanded="false">Menu</button>
+    <nav id="home-directory" aria-label="Portfolio" hidden><a href="#work">All projects</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+    <a class="folio" data-enter href="#t">
+      <div class="headline"><span data-num>01</span><span data-title>Pourewa Reserve</span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 17 17 1M2 1h15v15"/></svg></div>
+      <span data-caption>Wharekai section, master’s thesis</span>
+    </a>
+
+  <div class="canvas">
+    <a data-stage href="#t" aria-label="Open Pourewa Reserve"></a>
+    <button data-prev aria-label="Previous project"><svg width="35" height="20" viewBox="0 0 35 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M0 10h33M24 1l9 9-9 9"/></svg></button>
+    <button data-next aria-label="Next project"><svg width="35" height="20" viewBox="0 0 35 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M0 10h33M24 1l9 9-9 9"/></svg></button>
+    <nav id="list" hidden aria-label="Open a selected project"></nav>
+    <figure id="peek" hidden aria-hidden="true"></figure>
+  </div>
+
+    <div class="pages">
+      <button id="browse" aria-expanded="false" aria-controls="list">Selected work <svg aria-hidden="true" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4"><path d="M0 7h14M7 0v14"/></svg></button>
+      <nav aria-label="Selected work"></nav>
+      <button data-play>Pause</button>
+
+    </div>
+    <nav class="directory" aria-label="Portfolio">
+      <a href="#work">All projects</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+    </nav>
+
+</main>
+<script src="art.js"></script><script src="home.js"></script><script src="../studies/section.js"></script><script src="../studies/edit.js"></script><script src="../studies/pages.js"></script><script src="cv.js"></script><script src="core.js"></script><script src="threshold.js"></script><script src="sequence.js"></script><script src="design.js"></script>
+<script src="nav.js"></script>
+</body></html>
